@@ -17,7 +17,7 @@ I'm a forward deployed AI engineer. I sit with a team, find the manual steps tha
 
 I have built production software for 5+ years, the last 3 of them focused on AI. I ship a first version on the client's real data within one to two weeks, then add what production needs: guardrails, human approval for risky actions, audit logs, evals and tests.
 
-Most of my client work lives in private repositories, so the contribution graph shows private activity without the code. The open-source projects below are public rebuilds of the same approach.
+Most of my client work lives in the clients' own private repositories, so it does not show up here. The open-source projects below are public rebuilds of the same approach, with tests and CI.
 
 ## What I Work On
 
