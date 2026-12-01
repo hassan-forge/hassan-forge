@@ -6,9 +6,8 @@
 Multi-agent systems · RAG over your own data · MCP servers for your tools · AI automation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hassanafzal3techy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassanafzal3techy)
-[![Upwork](https://img.shields.io/badge/Upwork-Muhammad%20H.-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ce9cdccec9e1b9da)
-[![Rising Talent](https://img.shields.io/badge/Upwork-Rising%20Talent-1F57C3?style=for-the-badge)](https://www.upwork.com/freelancers/~01ce9cdccec9e1b9da)
-[![Contra](https://img.shields.io/badge/Contra-Muhammad%20Hassan-000000?style=for-the-badge)](https://contra.com/hassan_afzal_yzxa4081)
+[![Upwork](https://img.shields.io/badge/Upwork-Rising%20Talent-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ce9cdccec9e1b9da)
+[![Contra](https://img.shields.io/badge/Contra-Hire%20me-000000?style=for-the-badge)](https://contra.com/hassan_afzal_yzxa4081)
 
 </div>
 
