@@ -38,15 +38,16 @@ Most of my client work lives in the clients' own private repositories, so it doe
 
 ## Tech Stack
 
-| Area | Tools |
+| Area | Technologies |
 |---|---|
-| AI | ![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white) |
-| Backend | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white) |
-| Data | ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white) |
-| Frontend | ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white) |
-| Automation | ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![Gmail](https://img.shields.io/badge/Gmail%20automation-EA4335?logo=gmail&logoColor=white) ![Webhooks](https://img.shields.io/badge/REST%20%26%20Webhooks-555555) |
-| Cloud & Delivery | ![AWS](https://img.shields.io/badge/AWS-232F3E) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) |
-| AI Coding Tools | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=anthropic&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=white) |
+| AI Engineering | OpenAI, Claude, Gemini, LangGraph, LangChain, structured outputs, evals |
+| AI Protocols | MCP (Model Context Protocol), tool calling, REST APIs, webhooks |
+| Backend | Python, FastAPI, TypeScript, Node.js, NestJS |
+| RAG & Data | Qdrant, PostgreSQL, Supabase, Redis, SQLite |
+| Frontend & Mobile | Next.js, React, React Native, Expo |
+| Automation | n8n, Gmail automation, Slack and CRM integrations |
+| Infrastructure | AWS, Docker, GitHub Actions |
+| AI Coding Tools | Claude Code, Cursor |
 
 ## Experience
 
