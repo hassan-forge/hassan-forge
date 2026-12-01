@@ -1,53 +1,80 @@
-## Hi, I'm Hassan
+<div align="center">
 
-I'm a forward deployed AI engineer. I work with a team on a real process, find the manual steps that slow it down, and replace them with AI agents, RAG assistants and automations that run inside the tools the team already uses.
+# Muhammad Hassan
 
-Before moving fully into AI work I spent 4+ years building production software: API integrations, real-time data sync, auth, testing and CI/CD for startup and enterprise clients.
+**Forward Deployed AI Engineer · AI Agents, RAG & MCP · Python, LangGraph, FastAPI**<br/>
+Multi-agent systems · RAG over your own data · MCP servers for your tools · AI automation
 
-### What I build
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hassanafzal3techy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassanafzal3techy)
+[![Upwork](https://img.shields.io/badge/Upwork-Muhammad%20H.-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ce9cdccec9e1b9da)
+[![Rising Talent](https://img.shields.io/badge/Upwork-Rising%20Talent-1F57C3?style=for-the-badge)](https://www.upwork.com/freelancers/~01ce9cdccec9e1b9da)
+[![Contra](https://img.shields.io/badge/Contra-Muhammad%20Hassan-000000?style=for-the-badge)](https://contra.com/hassan_afzal_yzxa4081)
 
-- **AI agents** that read, decide and act across a CRM, inbox, documents and internal APIs, with a person approving the steps that touch customers or money
-- **RAG assistants** that answer from a company's own documents and data, with a source on every answer and an honest "I don't know" when the answer isn't there
-- **MCP servers** that let Claude, ChatGPT or a custom agent use internal systems, with clear permissions and an audit log
-- **Workflow automation** in n8n, Make or Zapier, and Python or Node.js services when a workflow tool isn't enough
+</div>
 
-### Client work
+## About
 
-| Project | What it is |
+I'm a forward deployed AI engineer. I sit with a team, find the manual steps that eat their week, and replace them with AI agents, RAG assistants and MCP integrations that run inside the tools they already use. My multi-agent AI counselor for a UK study-abroad consultancy is live for students in 23 countries and sends qualified leads straight to sales.
+
+I have built production software for 5+ years, the last 3 of them focused on AI. I ship a first version on the client's real data within one to two weeks, then add what production needs: guardrails, human approval for risky actions, audit logs, evals and tests.
+
+Most of my client work lives in private repositories, so the contribution graph shows private activity without the code. The open-source projects below are public rebuilds of the same approach.
+
+## What I Work On
+
+| AI Agents & Multi-Agent Systems | RAG Assistants | MCP & Automation |
+|---|---|---|
+| Agents that read, decide and act across a CRM, inbox and internal APIs | Answers from your own documents and data | MCP servers that let Claude or ChatGPT use your systems |
+| LangGraph orchestration with parallel steps | A source on every answer | Read-only by default, with a write policy |
+| A person approves anything touching customers or money | An honest "I don't know" when the answer isn't there | Audit log of every tool call |
+| Lead qualification, onboarding and follow-ups | Evals that catch wrong answers | n8n workflows, and Python services when a workflow tool isn't enough |
+
+## Selected Impact
+
+- **AI study-abroad counselor (StudyIcon UK):** designed and built a multi-agent RAG counselor that answers from the consultancy's knowledge base of 6,000+ chunks and hands qualified leads to sales. Live in production for students in 23 countries.
+- **Admitly (StudyIcon UK):** 8 AI agents that take each student through 13 automated stages, from first inquiry to post-arrival follow-up, with Gmail automation and a team dashboard. In final testing before launch.
+- **SparkEngine:** backend for a no-code agentic automation platform with agent orchestration, tool execution, RAG pipelines and one LLM layer that switches between OpenAI, Llama and DeepSeek.
+- **AI Lawyer:** retrieval pipelines and context management for a legal assistant, so answers come from the user's own contracts and policies, with voice input.
+- **Digbi Health (at Devsinc):** AI meal ratings and an AI coaching chat in a live health app, on the OpenAI API with structured outputs, retries and rate-limit handling.
+
+## Tech Stack
+
+| Area | Tools |
 |---|---|
-| [AI Study-Abroad Counselor](case-studies/study-abroad-ai-counselor.md) | Multi-agent RAG counselor for a study-abroad consultancy. Answers student questions from the consultancy's own data and qualifies leads for sales. **Live in production, serving students across 23 countries.** LangGraph, Qdrant, OpenAI, FastAPI, Next.js, AWS |
-| [Admitly](case-studies/admitly.md) | 8 AI agents running the student journey across 13 automated stages, from first inquiry to post-arrival follow-up, with a dashboard for the team. In final testing. Gemini 2.5 Flash, FastAPI, Gmail automation, Flutter Web, AWS |
-| SparkEngine | Backend for a no-code agentic automation platform: multi-agent orchestration, tool calls, RAG, and one LLM layer that switches between OpenAI, Llama and DeepSeek. Python, FastAPI, NestJS, Supabase, Redis, Kubernetes |
-| AI Lawyer | Retrieval pipelines and context management for a legal assistant, so answers come from the user's own contracts and policies and hold context across long conversations |
-| Digbi Health (at Devsinc) | AI meal ratings and an AI coaching chat in a live health app, on the OpenAI API with structured outputs, retries and rate-limit handling |
+| AI | ![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white) |
+| Backend | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white) |
+| Data | ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white) |
+| Frontend | ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white) |
+| Automation | ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![Gmail](https://img.shields.io/badge/Gmail%20automation-EA4335?logo=gmail&logoColor=white) ![Webhooks](https://img.shields.io/badge/REST%20%26%20Webhooks-555555) |
+| Cloud & Delivery | ![AWS](https://img.shields.io/badge/AWS-232F3E) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white) |
+| AI Coding Tools | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?logo=anthropic&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=white) |
 
-Client code stays private; the links above are case studies with the architecture and results.
+## Experience
 
-### Open-source projects
+| Role | Company | Focus |
+|---|---|---|
+| Forward Deployed AI Engineer | StudyIcon UK, study-abroad consultancy (UK, Pakistan, UAE) | Multi-agent AI counselor live in 23 countries, Admitly admissions system, deployment on AWS |
+| Forward Deployed AI Engineer | Self-employed (Upwork) | AI agents, RAG assistants and MCP integrations for clients, including SparkEngine and AI Lawyer |
+| Junior AI Engineer | Devsinc | AI features for Digbi Health, a live consumer health app |
 
-| Project | What it shows |
-|---|---|
-| [study-abroad-counselor-demo](https://github.com/hassan-forge/study-abroad-counselor-demo) | Public rebuild of the AI Study-Abroad Counselor with sample data: 7 LangGraph agents, Qdrant RAG with citations, rule-based lead scoring and CRM handoff, FastAPI with streaming, a Next.js chat, 30 tests and CI |
-| [ai-support-agent](https://github.com/hassan-forge/ai-support-agent) | Support agent with a FastAPI backend and a Next.js web app: RAG over docs with citations, tool calls (order lookup, tickets), and a support console where a person approves or rejects refunds. Evals and tests |
-| [crm-mcp-server](https://github.com/hassan-forge/crm-mcp-server) | TypeScript MCP server that gives an AI model safe access to CRM data: read and write tools, a permission policy and an audit log. Includes a Next.js console that drives the server over MCP |
-| [expo-supabase-starter](https://github.com/hassan-forge/expo-supabase-starter) | React Native + Expo app on a Supabase backend: auth, profiles with row level security, and a Deno Edge Function that sends push notifications |
+## Recent Work
 
-These are reference projects I built to show how I structure client work. The AI projects run locally with no API key (an offline model is included) and switch to a real model with one setting.
+| Project | What it is | Stack |
+|---|---|---|
+| [AI Study-Abroad Counselor](case-studies/study-abroad-ai-counselor.md) | Multi-agent RAG counselor that qualifies leads, live in 23 countries | LangGraph, Qdrant, OpenAI, FastAPI, Next.js, AWS |
+| [Admitly](case-studies/admitly.md) | 8 agents across 13 stages of the student journey, with a team dashboard | Gemini 2.5 Flash, FastAPI, Gmail automation, AWS |
+| SparkEngine | Agentic automation backend with one LLM layer for OpenAI, Llama and DeepSeek | Python, FastAPI, NestJS, Supabase, Redis |
+| AI Lawyer | Legal document assistant grounded in the user's own contracts, with voice input | Python, RAG pipelines |
 
-### How I work
+## Open-Source Projects
 
-1. Start from one process and the number it should move: hours saved, response time or errors
-2. Ship a working version on real data in 1 to 2 weeks
-3. Add the production parts: error handling, logging, cost limits, evals and a handoff to a person
-4. Deploy in the client's own accounts and hand over code, docs and a walkthrough
+| Repo | What it is | Stack |
+|---|---|---|
+| [study-abroad-counselor-demo](https://github.com/hassan-forge/study-abroad-counselor-demo) | Public rebuild of the production counselor: 7 LangGraph agents, Qdrant RAG with citations, rule-based lead scoring and CRM handoff, 30 tests | LangGraph, Qdrant, FastAPI, Next.js, Docker |
+| [ai-support-agent](https://github.com/hassan-forge/ai-support-agent) | Support agent that answers from docs with citations, calls tools, and sends refunds to a human approval console, 31 tests plus evals | FastAPI, Next.js, Claude or OpenAI |
+| [crm-mcp-server](https://github.com/hassan-forge/crm-mcp-server) | MCP server that gives Claude safe CRM access: read-only defaults, a write policy, an audit log and a web console, 19 tests | TypeScript, MCP SDK, Next.js |
+| [expo-supabase-starter](https://github.com/hassan-forge/expo-supabase-starter) | React Native app on Supabase with auth, row level security and a Deno Edge Function for push notifications | Expo, Supabase, Deno |
 
-### Stack
+## Work With Me
 
-- **AI:** Claude API · OpenAI API · Google Gemini · LangGraph · LangChain · multi-agent systems · RAG · Qdrant · Model Context Protocol · Claude Code
-- **Backend:** Python · FastAPI · Node.js · TypeScript · PostgreSQL · Supabase · Firebase
-- **Automation:** n8n · Make · Zapier · REST APIs and webhooks
-- **Delivery:** Docker · GitHub Actions · AWS
-
-### Work with me
-
-Available for AI agent, RAG and automation projects through [Upwork](https://www.upwork.com/freelancers/~01ce9cdccec9e1b9da).
+Send me the process that eats your team's week, and I'll reply with the architecture, what to automate, the monthly running cost and a fixed-price plan: [Upwork](https://www.upwork.com/freelancers/~01ce9cdccec9e1b9da) · [LinkedIn](https://www.linkedin.com/in/hassanafzal3techy) · [Contra](https://contra.com/hassan_afzal_yzxa4081)
