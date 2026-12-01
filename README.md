@@ -76,6 +76,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 | [invoice-extraction-pipeline](https://github.com/hassan-forge/invoice-extraction-pipeline) | Invoice PDFs to structured data with checks that do not trust the model, a human review queue, and an eval that gates CI, 58 tests | FastAPI, OpenAI, pypdf, Next.js |
 | [crm-mcp-server](https://github.com/hassan-forge/crm-mcp-server) | MCP server that gives Claude safe CRM access: read-only defaults, a write policy, an audit log and a web console, 19 tests | TypeScript, MCP SDK, Next.js |
 | [expo-supabase-starter](https://github.com/hassan-forge/expo-supabase-starter) | React Native app on Supabase with auth, row level security and a Deno Edge Function for push notifications | Expo, Supabase, Deno |
+| [n8n-ai-lead-scoring](https://github.com/hassan-forge/n8n-ai-lead-scoring) | Two n8n workflows that score every new lead with AI, save it to Google Sheets, alert on hot leads and send a follow up with a reminder, 17 tests plus an end to end run in n8n | n8n, OpenAI, Google Sheets, Gmail |
 
 ### What each project proves
 
@@ -86,6 +87,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 | crm-mcp-server | 19 | | Big or closing deals left to a person | Read-only by default | Write policy, allowlist, JSONL audit log |
 | ai-workflow-automation | 44 | | Failed runs replayed from the dashboard | Retries with backoff, resume, dead letter | Signed webhooks, idempotency, dry run |
 | invoice-extraction-pipeline | 58 | Field accuracy and routing, gates CI | Review queue, overrides need a reason | Checks every value against the page | Duplicate detection, audit trail |
+| n8n-ai-lead-scoring | 17 | End to end run in n8n against a mock OpenAI API | Hot leads go to a person by email | Failed AI calls are retried, then saved as review | Follow ups only to hot and warm leads, reminder only if there is no reply |
 
 All of them run in GitHub Actions on every push, and every README has the architecture, how to run it, configuration, security and what was left out on purpose.
 
