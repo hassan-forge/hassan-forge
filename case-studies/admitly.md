@@ -21,7 +21,7 @@ Once a student became a lead, counselors handled everything by hand: collecting 
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     L[New lead] --> API[FastAPI backend]
     API --> A[8 AI agents<br/>Gemini 2.5 Flash]
     A <-->|send and read email| M[Gmail SMTP / IMAP]
