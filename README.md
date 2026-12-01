@@ -71,6 +71,8 @@ Most of my client work lives in the clients' own private repositories, so it doe
 |---|---|---|
 | [study-abroad-counselor-demo](https://github.com/hassan-forge/study-abroad-counselor-demo) | Public rebuild of the production counselor: 7 LangGraph agents, Qdrant RAG with citations, rule-based lead scoring and CRM handoff, 30 tests | LangGraph, Qdrant, FastAPI, Next.js, Docker |
 | [ai-support-agent](https://github.com/hassan-forge/ai-support-agent) | Support agent that answers from docs with citations, calls tools, and sends refunds to a human approval console, 31 tests plus evals | FastAPI, Next.js, Claude or OpenAI |
+| [ai-workflow-automation](https://github.com/hassan-forge/ai-workflow-automation) | Webhook to AI to CRM and Slack automation with signed webhooks, a durable queue, retries that resume at the failed step, and a run dashboard, 44 tests | FastAPI, OpenAI, Next.js, Docker |
+| [invoice-extraction-pipeline](https://github.com/hassan-forge/invoice-extraction-pipeline) | Invoice PDFs to structured data with checks that do not trust the model, a human review queue, and an eval that gates CI, 58 tests | FastAPI, OpenAI, pypdf, Next.js |
 | [crm-mcp-server](https://github.com/hassan-forge/crm-mcp-server) | MCP server that gives Claude safe CRM access: read-only defaults, a write policy, an audit log and a web console, 19 tests | TypeScript, MCP SDK, Next.js |
 | [expo-supabase-starter](https://github.com/hassan-forge/expo-supabase-starter) | React Native app on Supabase with auth, row level security and a Deno Edge Function for push notifications | Expo, Supabase, Deno |
 
