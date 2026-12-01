@@ -55,7 +55,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 |---|---|---|
 | Forward Deployed AI Engineer | StudyIcon UK, study-abroad consultancy (UK, Pakistan, UAE) | Multi-agent AI counselor live in 23 countries, Admitly admissions system, deployment on AWS |
 | Forward Deployed AI Engineer | Self-employed (Upwork) | AI agents, RAG assistants and MCP integrations for clients, including SparkEngine and AI Lawyer |
-| Junior AI Engineer | Devsinc | AI features for Digbi Health, a live consumer health app |
+| Junior AI Engineer Intern (2021 to 2022) | Devsinc | AI features for Digbi Health, a live consumer health app |
 
 ## Recent Work
 
