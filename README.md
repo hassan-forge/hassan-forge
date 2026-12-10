@@ -32,6 +32,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 
 - **AI study-abroad counselor (StudyIcon UK):** designed and built a multi-agent RAG counselor that answers from the consultancy's knowledge base of 6,000+ chunks and hands qualified leads to sales. Live in production for students in 23 countries.
 - **Admitly (StudyIcon UK):** 8 AI agents that take each student through 13 automated stages, from first inquiry to post-arrival follow-up, with Gmail automation and a team dashboard. In final testing before launch.
+- **erxes:** designed and built the AI layer of an open-source HubSpot alternative: agents grounded in a team's own contacts, deals, tickets and documents, AI workflow steps that classify, summarize and draft replies, and MCP and API access for Claude and OpenAI.
 - **SparkEngine:** backend for a no-code agentic automation platform with agent orchestration, tool execution, RAG pipelines and one LLM layer that switches between OpenAI, Llama and DeepSeek.
 - **AI Lawyer:** retrieval pipelines and context management for a legal assistant, so answers come from the user's own contracts and policies, with voice input.
 - **Digbi Health (at Devsinc):** AI meal ratings and an AI coaching chat in a live health app, on the OpenAI API with structured outputs, retries and rate-limit handling.
@@ -63,6 +64,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 |---|---|---|
 | [AI Study-Abroad Counselor](case-studies/study-abroad-ai-counselor.md) | Multi-agent RAG counselor that qualifies leads, live in 23 countries | LangGraph, Qdrant, OpenAI, FastAPI, Next.js, AWS |
 | [Admitly](case-studies/admitly.md) | 8 agents across 13 stages of the student journey, with a team dashboard | Gemini 2.5 Flash, FastAPI, Gmail automation, AWS |
+| [erxes](https://erxes.io/) | AI agents, AI workflow steps and MCP access for an open-source CRM | Node.js, TypeScript, GraphQL, MongoDB, MCP |
 | SparkEngine | Agentic automation backend with one LLM layer for OpenAI, Llama and DeepSeek | Python, FastAPI, NestJS, Supabase, Redis |
 | AI Lawyer | Legal document assistant grounded in the user's own contracts, with voice input | Python, RAG pipelines |
 
