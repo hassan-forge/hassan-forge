@@ -77,7 +77,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 
 | Repo | What it is | Stack |
 |---|---|---|
-| [study-abroad-counselor-demo](https://github.com/hassan-forge/study-abroad-counselor-demo) | Public rebuild of the production counselor: 7 LangGraph agents, Qdrant RAG with citations, rule-based lead scoring and CRM handoff, a retrieval eval, 32 tests | LangGraph, Qdrant, FastAPI, Next.js, Docker |
+| [study-abroad-counselor-demo](https://github.com/hassan-forge/study-abroad-counselor-demo) | Public rebuild of the production counselor: 7 LangGraph agents, Qdrant RAG with citations, rule-based lead scoring and CRM handoff, a retrieval eval, 34 tests | LangGraph, Qdrant, FastAPI, Next.js, Docker |
 | [ai-support-agent](https://github.com/hassan-forge/ai-support-agent) | Support agent that answers from docs with citations, calls tools, and sends refunds to a human approval console, 31 tests plus evals | FastAPI, Next.js, Claude or OpenAI |
 | [ai-workflow-automation](https://github.com/hassan-forge/ai-workflow-automation) | Webhook to AI to CRM and Slack automation with signed webhooks, a durable queue, retries that resume at the failed step, and a run dashboard, 44 tests | FastAPI, OpenAI, Next.js, Docker |
 | [invoice-extraction-pipeline](https://github.com/hassan-forge/invoice-extraction-pipeline) | Invoice PDFs to structured data with checks that do not trust the model, a human review queue, and an eval that gates CI, 58 tests | FastAPI, OpenAI, pypdf, Next.js |
@@ -89,7 +89,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 
 | Project | Tests | Evals | Human in the loop | Reliability | Safeguards |
 |---|---|---|---|---|---|
-| study-abroad-counselor-demo | 32 | Retrieval hit@k and refusal, with a threshold sweep | Hot leads handed to sales once | Refuses when nothing relevant is found | Admin routes off unless a token is set |
+| study-abroad-counselor-demo | 34 | Retrieval hit@k and refusal, with a threshold sweep | Hot leads handed to sales once | Refuses when nothing relevant is found | Admin routes off unless a token is set |
 | ai-support-agent | 31 | Answer and tool-use cases per provider | Every refund waits for approval | Step and token caps, handoff on failure | Audit log of messages, tools and decisions |
 | crm-mcp-server | 19 | | Big or closing deals left to a person | Read-only by default | Write policy, allowlist, JSONL audit log |
 | ai-workflow-automation | 44 | | Failed runs replayed from the dashboard | Retries with backoff, resume, dead letter | Signed webhooks, idempotency, dry run |
