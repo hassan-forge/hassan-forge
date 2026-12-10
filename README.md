@@ -31,7 +31,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 ## Selected Impact
 
 - **AI study-abroad counselor (StudyIcon UK):** designed and built a multi-agent RAG counselor that answers from the consultancy's knowledge base of 6,000+ chunks and hands qualified leads to sales. Live in production for students in 23 countries.
-- **Admitly (StudyIcon UK):** 8 AI agents that take each student through 13 automated stages, from first inquiry to post-arrival follow-up, with Gmail automation and a team dashboard. In final testing before launch.
+- **Admitly (StudyIcon UK):** 8 AI agents that take each student through 13 automated stages, from first inquiry to post-arrival follow-up, with Gmail automation and a team dashboard. Live at [admitly.ai](https://admitly.ai/).
 - **erxes:** designed and built the AI layer of an open-source HubSpot alternative: agents grounded in a team's own contacts, deals, tickets and documents, AI workflow steps that classify, summarize and draft replies, and MCP and API access for Claude and OpenAI.
 - **SparkEngine:** backend for a no-code agentic automation platform with agent orchestration, tool execution, RAG pipelines and one LLM layer that switches between OpenAI, Llama and DeepSeek.
 - **AI Lawyer:** retrieval pipelines and context management for a legal assistant, so answers come from the user's own contracts and policies, with voice input.
@@ -56,6 +56,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 |---|---|---|
 | Forward Deployed AI Engineer | StudyIcon UK, study-abroad consultancy (UK, Pakistan, UAE) | Multi-agent AI counselor live in 23 countries, Admitly admissions system, deployment on AWS |
 | Forward Deployed AI Engineer | Self-employed (Upwork) | AI agents, RAG assistants and MCP integrations for clients, including SparkEngine and AI Lawyer |
+| Senior AI Engineer (2023 to 2026) | Devsinc | AI features for enterprise and startup clients, scoped with product teams, tested with QA, and code reviews on prompt design and AI integrations |
 | Junior AI Engineer Intern (2021 to 2022) | Devsinc | AI features for Digbi Health, a live consumer health app |
 
 ## Recent Work

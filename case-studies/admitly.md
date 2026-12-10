@@ -4,7 +4,7 @@
 
 Client: the same study-abroad consultancy as the [AI Study-Abroad Counselor](study-abroad-ai-counselor.md).
 Role: forward deployed AI engineer at the consultancy.
-Status: in final testing before launch.
+Status: live at [admitly.ai](https://admitly.ai/).
 
 > This is a case study. The code and data belong to the client, so they are not published here.
 
