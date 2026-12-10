@@ -34,7 +34,9 @@ Most of my client work lives in the clients' own private repositories, so it doe
 - **Admitly (StudyIcon UK):** 8 AI agents that take each student through 13 automated stages, from first inquiry to post-arrival follow-up, with Gmail automation and a team dashboard. Live at [admitly.ai](https://admitly.ai/).
 - **erxes:** designed and built the AI layer of an open-source HubSpot alternative: agents grounded in a team's own contacts, deals, tickets and documents, AI workflow steps that classify, summarize and draft replies, and MCP and API access for Claude and OpenAI.
 - **SparkEngine:** backend for a no-code agentic automation platform with agent orchestration, tool execution, RAG pipelines and one LLM layer that switches between OpenAI, Llama and DeepSeek.
-- **AI Lawyer:** retrieval pipelines and context management for a legal assistant, so answers come from the user's own contracts and policies, with voice input.
+- **Underheard:** realtime voice agent on the OpenAI Realtime API that interviews people for market research and screens candidates in 7 languages, plus the phone and WhatsApp calling flows and the Next.js findings dashboard.
+- **Legora (through an agency):** legal research AI that answers questions from legal documents, plus review and drafting features, with Python, FastAPI, Next.js and the OpenAI or Claude API.
+- **Denser:** RAG chatbot with cited answers, voice and email agents, actions, integrations and a helpdesk dashboard, with hybrid keyword and vector retrieval plus a reranker.
 - **Digbi Health (at Devsinc):** AI meal ratings and an AI coaching chat in a live health app, on the OpenAI API with structured outputs, retries and rate-limit handling.
 
 ## Tech Stack
@@ -55,7 +57,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 | Role | Company | Focus |
 |---|---|---|
 | Forward Deployed AI Engineer | StudyIcon UK, study-abroad consultancy (UK, Pakistan, UAE) | Multi-agent AI counselor live in 23 countries, Admitly admissions system, deployment on AWS |
-| Forward Deployed AI Engineer | Self-employed (Upwork) | AI agents, RAG assistants and MCP integrations for clients, including SparkEngine and AI Lawyer |
+| Forward Deployed AI Engineer | Self-employed (Upwork) | AI agents, RAG assistants and MCP integrations for clients, including Underheard, Denser, erxes and SparkEngine, and Legora through an agency |
 | Senior AI Engineer (2023 to 2026) | Devsinc | AI features for enterprise and startup clients, scoped with product teams, tested with QA, and code reviews on prompt design and AI integrations |
 | Junior AI Engineer Intern (2021 to 2022) | Devsinc | AI features for Digbi Health, a live consumer health app |
 
@@ -67,7 +69,9 @@ Most of my client work lives in the clients' own private repositories, so it doe
 | [Admitly](case-studies/admitly.md) | 8 agents across 13 stages of the student journey, with a team dashboard | Gemini 2.5 Flash, FastAPI, Gmail automation, AWS |
 | [erxes](https://erxes.io/) | AI agents, AI workflow steps and MCP access for an open-source CRM | Node.js, TypeScript, GraphQL, MongoDB, MCP |
 | SparkEngine | Agentic automation backend with one LLM layer for OpenAI, Llama and DeepSeek | Python, FastAPI, NestJS, Supabase, Redis |
-| AI Lawyer | Legal document assistant grounded in the user's own contracts, with voice input | Python, RAG pipelines |
+| [Underheard](https://underheard.ai) | AI voice interviewer for market research and candidate screening, 7 languages | OpenAI Realtime API, Next.js, React |
+| [Legora](https://legora.com) | Legal research, review and drafting AI, through an agency | Python, FastAPI, Next.js, OpenAI or Claude |
+| [Denser](https://denser.ai) | AI chatbots and agents trained on business data, with cited answers | Python, hybrid retrieval, OpenAI, Claude |
 
 ## Open-Source Projects
 
