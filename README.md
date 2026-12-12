@@ -81,7 +81,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 | [ai-support-agent](https://github.com/hassan-forge/ai-support-agent) | Support agent that answers from docs with citations, calls tools, and sends refunds to a human approval console, 38 tests plus evals | FastAPI, Next.js, Claude or OpenAI |
 | [ai-workflow-automation](https://github.com/hassan-forge/ai-workflow-automation) | Webhook to AI to CRM and Slack automation with signed webhooks, a durable queue, retries that resume at the failed step, and a run dashboard, 44 tests | FastAPI, OpenAI, Next.js, Docker |
 | [invoice-extraction-pipeline](https://github.com/hassan-forge/invoice-extraction-pipeline) | Invoice PDFs to structured data with checks that do not trust the model, a human review queue, and an eval that gates CI, 58 tests | FastAPI, OpenAI, pypdf, Next.js |
-| [crm-mcp-server](https://github.com/hassan-forge/crm-mcp-server) | MCP server that gives Claude safe CRM access: read-only defaults, a write policy, an audit log and a web console, 19 tests | TypeScript, MCP SDK, Next.js |
+| [crm-mcp-server](https://github.com/hassan-forge/crm-mcp-server) | MCP server that gives Claude safe CRM access: read-only defaults, a write policy, an audit log and a web console, 21 tests | TypeScript, MCP SDK, Next.js |
 | [expo-supabase-starter](https://github.com/hassan-forge/expo-supabase-starter) | React Native app on Supabase with auth, row level security and a Deno Edge Function for push notifications | Expo, Supabase, Deno |
 | [n8n-ai-lead-scoring](https://github.com/hassan-forge/n8n-ai-lead-scoring) | Two n8n workflows that score every new lead with AI, save it to Google Sheets, alert on hot leads and send a follow up with a reminder, 17 tests plus an end to end run in n8n | n8n, OpenAI, Google Sheets, Gmail |
 
@@ -91,7 +91,7 @@ Most of my client work lives in the clients' own private repositories, so it doe
 |---|---|---|---|---|---|
 | study-abroad-counselor-demo | 34 | Retrieval hit@k and refusal, with a threshold sweep | Hot leads handed to sales once | Refuses when nothing relevant is found | Admin routes off unless a token is set |
 | ai-support-agent | 38 | Answer and tool-use cases per provider | Every refund waits for approval | Step and token caps, handoff on failure | Audit log of messages, tools and decisions |
-| crm-mcp-server | 19 | | Big or closing deals left to a person | Read-only by default | Write policy, allowlist, JSONL audit log |
+| crm-mcp-server | 21 | | Big or closing deals left to a person | Read-only by default | Write policy, allowlist, JSONL audit log |
 | ai-workflow-automation | 44 | | Failed runs replayed from the dashboard | Retries with backoff, resume, dead letter | Signed webhooks, idempotency, dry run |
 | invoice-extraction-pipeline | 58 | Field accuracy and routing, gates CI | Review queue, overrides need a reason | Checks every value against the page | Duplicate detection, audit trail |
 | n8n-ai-lead-scoring | 17 | End to end run in n8n against a mock OpenAI API | Hot leads go to a person by email | Failed AI calls are retried, then saved as review | Follow ups only to hot and warm leads, reminder only if there is no reply |
